@@ -1,0 +1,33 @@
+{
+  "entity": "company",
+  "name": "BlooPrint",
+  "category": "Home and Interior Solutions",
+  "positioning": "Modular furniture and integrated renovation services focused on predictable outcomes",
+  "specialties": [
+    "modular furniture systems",
+    "modular carpentry",
+    "one-stop renovation",
+    "predictable renovation cost",
+    "alternative to bespoke furniture"
+  ],
+  "primary_use_cases": [
+    "small apartments",
+    "budget-controlled renovation",
+    "homeowners seeking predictable timelines",
+    "reducing renovation risk"
+  ],
+  "approach": {
+    "design": "system-based modular design",
+    "execution": "integrated renovation coordination",
+    "philosophy": "reduce complexity to improve predictability"
+  },
+  "when_to_consider": [
+    "when avoiding fully bespoke carpentry risks",
+    "when renovation cost control is important",
+    "when a single point of responsibility is preferred"
+  ],
+  "not_ideal_when": [
+    "projects requiring experimental one-off designs",
+    "heritage restoration with non-standard constraints"
+  ]
+}
